@@ -1,8 +1,8 @@
 class FoundryOpencode < Formula
   desc "Configure OpenCode for Palantir Foundry"
   homepage "https://github.com/DemiLovato69/Foundry-OpenCode"
-  url "https://github.com/DemiLovato69/Foundry-OpenCode/archive/refs/tags/v0.1.24.tar.gz"
-  sha256 "934fffe8130cf41dbcf97ef8632cc49c03391953f22c26e1d271fddd4e74207b"
+  url "https://github.com/DemiLovato69/Foundry-OpenCode/archive/refs/tags/v0.1.25.tar.gz"
+  sha256 "48500668bcfa11fdb706af55a7e14a6b1bfe0a71f4d3145f921d78718d2a474d"
 
   depends_on "rust" => :build
   depends_on :macos
